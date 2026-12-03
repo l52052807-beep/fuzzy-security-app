@@ -1,9 +1,7 @@
-pip install streamlit numpy matplotlib scikit-fuzzy
+streamlit
 
-streamlit — веб-сайт (интерфейс с ползунками).
+numpy
 
-numpy — математика
+matplotlib
 
-matplotlib — графики
-
-scikit-fuzzy — нечеткая логика
+scikit-fuzzy
