@@ -1,7 +1,5 @@
 streamlit
-
 numpy
-
 matplotlib
-
+scipy
 scikit-fuzzy
