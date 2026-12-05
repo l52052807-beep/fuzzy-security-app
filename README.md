@@ -53,3 +53,9 @@
 ```bash
 pip install -r requirements.txt
 streamlit run app.py
+
+---
+
+## Ссылки
+
+- **Работающее приложение:** [fuzzy-security-app-hs5mrbssld4epqxyqefyvr.streamlit.app](https://fuzzy-security-app-hs5mrbssld4epqxyqefyvr.streamlit.app)
