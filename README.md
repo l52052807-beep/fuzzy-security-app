@@ -44,7 +44,7 @@
 - NumPy
 - Matplotlib
 - Scikit-Fuzzy
-- SciPy (для статистической обработки)
+- SciPy
 
 ---
 
